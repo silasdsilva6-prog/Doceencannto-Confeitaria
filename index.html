@@ -1,20 +1,29 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Doce Encanto | Candeias</title>
-  <meta name="description" content="Açaí, cremes e sucos feitos na hora em Candeias.">
+
+  <title>Doce Encanto | Confeitaria</title>
+
+  <meta name="description"
+    content="Bolos, brigadeiros, cocadas, salgados e kits festa preparados com carinho pela Doce Encanto em Candeias.">
+
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-  <!-- CABEÇALHO: nome da empresa e menu -->
+  <!-- CABEÇALHO -->
   <header class="cabecalho">
+
     <a href="#inicio" class="marca">
-      <img src="./img/logo-doce.png" alt="" width="44" height="44">
+      <img src="img/Logo.png" alt="Logo Doce Encanto">
       <span>Doce Encanto</span>
     </a>
+
     <nav aria-label="Menu principal">
       <ul class="menu">
         <li><a href="#inicio">Início</a></li>
@@ -23,139 +32,523 @@
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
+
   </header>
+
 
   <main>
 
-    <!-- SEÇÃO 1: INÍCIO -->
+    <!-- INÍCIO -->
     <section id="inicio" class="inicio">
-      <h1>Os Melhores Bolos da Cidade</h1>
-      <p>Cada pedaço, uma doce experiência..</p>
-      <a href="#contato" class="botao">Fazer pedido</a>
+
+      <div class="inicio-conteudo">
+
+        <p class="subtitulo">DOCE ENCANTO CONFEITARIA</p>
+
+        <h1>
+          Momentos especiais merecem sabores especiais!
+        </h1>
+
+        <p>
+          Bolos, doces, salgados e kits festa preparados
+          com carinho para você.
+        </p>
+
+        <a href="#catalogo" class="botao">
+          Conheça nosso cardápio
+        </a>
+
+      </div>
+
     </section>
 
-    <!-- SEÇÃO 2: CATÁLOGO -->
+
+    <!-- CARDÁPIO -->
     <section id="catalogo" class="secao">
-      <h2>Cardápio</h2>
 
-      <div class="filtros" aria-label="Filtrar o cardápio por categoria">
-        <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
-        <button type="button" class="filtro" data-filtro="acai" aria-pressed="false">Açaí</button>
-        <button type="button" class="filtro" data-filtro="creme" aria-pressed="false">Cremes</button>
-        <button type="button" class="filtro" data-filtro="suco" aria-pressed="false">Sucos</button>
-        <button type="button" class="filtro" data-filtro="combo" aria-pressed="false">Combos</button>
+      <div class="titulo-secao">
+
+        <p class="subtitulo">NOSSAS DELÍCIAS</p>
+
+        <h2>Nosso Cardápio</h2>
+
+        <p>
+          Escolha sua categoria favorita!
+        </p>
+
       </div>
 
+
+      <!-- FILTROS DE CATEGORIAS -->
+      <div class="filtros">
+
+        <button
+          type="button"
+          class="filtro ativo"
+          data-filtro="todos"
+          aria-pressed="true">
+          Todos
+        </button>
+
+        <button
+          type="button"
+          class="filtro"
+          data-filtro="bolos"
+          aria-pressed="false">
+          Bolos
+        </button>
+
+        <button
+          type="button"
+          class="filtro"
+          data-filtro="brigadeiros"
+          aria-pressed="false">
+          Brigadeiros
+        </button>
+
+        <button
+          type="button"
+          class="filtro"
+          data-filtro="cocadas"
+          aria-pressed="false">
+          Cocadas
+        </button>
+
+        <button
+          type="button"
+          class="filtro"
+          data-filtro="salgados"
+          aria-pressed="false">
+          Salgados
+        </button>
+
+        <button
+          type="button"
+          class="filtro"
+          data-filtro="combos"
+          aria-pressed="false">
+          Combos e Kits
+        </button>
+
+      </div>
+
+
+      <!-- PRODUTOS -->
       <div class="cards">
-        <article class="card" data-categoria="acai">
-          <img src="img/acai.svg" alt="Copo de açaí com frutas por cima" width="200" height="150">
-          <h3>Açaí 300 ml</h3>
-          <p>Açaí puro com 2 acompanhamentos.</p>
-          <p class="preco">R$ 12,00</p>
+
+
+        <!-- BOLO DE AIPIM -->
+        <article class="card" data-categoria="bolos">
+
+          <img
+            src="img/bolo-macaxeira.jpg"
+            alt="Bolo de aipim cremoso"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Bolo de aipim</h3>
+
+            <p>
+              Bolo caseiro de aipim, com textura macia
+              e sabor irresistível.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="acai">
-          <img src="img/acai.svg" alt="Copo grande de açaí com frutas" width="200" height="150">
-          <h3>Açaí 500 ml</h3>
-          <p>O mais pedido, com 3 acompanhamentos.</p>
-          <p class="preco">R$ 18,00</p>
+
+
+        <!-- BOLO DE ANIVERSÁRIO -->
+        <article class="card" data-categoria="bolos">
+
+          <img
+            src="img/bolo-aniversario.jpg"
+            alt="Bolo decorado de aniversário"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Bolo de aniversário</h3>
+
+            <p>
+              Bolos especiais para celebrar seus
+              melhores momentos.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="acai">
-          <img src="img/acai.svg" alt="Tigela de açaí com frutas" width="200" height="150">
-          <h3>Tigela 700 ml</h3>
-          <p>Açaí na tigela com banana, granola e leite em pó.</p>
-          <p class="preco">R$ 25,00</p>
+
+
+        <!-- BRIGADEIROS -->
+        <article class="card" data-categoria="brigadeiros">
+
+          <img
+            src="img/brigadeiro.jpg"
+            alt="Brigadeiros de chocolate"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Brigadeiros</h3>
+
+            <p>
+              Docinhos tradicionais de chocolate,
+              perfeitos para qualquer comemoração.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="creme">
-          <img src="img/creme.svg" alt="Taça de creme de cupuaçu" width="200" height="150">
-          <h3>Creme de cupuaçu</h3>
-          <p>Creme gelado de cupuaçu, 300 ml.</p>
-          <p class="preco">R$ 15,00</p>
+
+
+        <!-- COCADAS -->
+        <article class="card" data-categoria="cocadas">
+
+          <img
+            src="img/cocada.jpg"
+            alt="Cocadas artesanais"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Cocadas</h3>
+
+            <p>
+              Deliciosas cocadas com aquele
+              gostinho especial de tradição.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="creme">
-          <img src="img/creme.svg" alt="Taça de creme de ninho" width="200" height="150">
-          <h3>Creme de ninho</h3>
-          <p>Creme de leite ninho com morango, 300 ml.</p>
-          <p class="preco">R$ 14,00</p>
+
+
+        <!-- COXINHAS -->
+        <article class="card" data-categoria="salgados">
+
+          <img
+            src="img/coxinhas.jpg"
+            alt="Coxinhas douradas"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Coxinhas</h3>
+
+            <p>
+              Salgados saborosos, ideais para festas,
+              reuniões e momentos especiais.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="suco">
-          <img src="img/suco.svg" alt="Copo de suco de cajá" width="200" height="150">
-          <h3>Suco de cajá</h3>
-          <p>Suco natural de cajá, 500 ml.</p>
-          <p class="preco">R$ 8,00</p>
+
+
+        <!-- PASTEL ASSADO -->
+        <article class="card" data-categoria="salgados">
+
+          <img
+            src="img/pastel.jpg"
+            alt="Pastéis assados"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Pastel assado</h3>
+
+            <p>
+              Pastéis dourados e saborosos
+              para compartilhar.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="suco">
-          <img src="img/suco.svg" alt="Copo de suco de acerola" width="200" height="150">
-          <h3>Suco de acerola</h3>
-          <p>Suco natural de acerola, 500 ml.</p>
-          <p class="preco">R$ 8,00</p>
+
+
+        <!-- SALGADOS VARIADOS -->
+        <article class="card" data-categoria="salgados">
+
+          <img
+            src="img/salgados.jpg"
+            alt="Salgados variados"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Salgados variados</h3>
+
+            <p>
+              Uma seleção de salgados para
+              deixar sua comemoração completa.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
-        <article class="card" data-categoria="combo">
-          <img src="img/combo.svg" alt="Dois copos de açaí lado a lado" width="200" height="150">
-          <h3>Combo casal</h3>
-          <p>Dois açaís de 500 ml com acompanhamentos.</p>
-          <p class="preco">R$ 32,00</p>
+
+
+        <!-- KIT FESTA -->
+        <article class="card" data-categoria="combos">
+
+          <img
+            src="img/kitfesta.jpg"
+            alt="Kit festa completo"
+            loading="lazy">
+
+          <div class="card-conteudo">
+
+            <h3>Kit festa</h3>
+
+            <p>
+              Tudo para tornar sua comemoração
+              ainda mais prática e especial.
+            </p>
+
+            <p class="preco">Consulte valores</p>
+
+          </div>
+
         </article>
+
+
       </div>
+
     </section>
 
-    <!-- SEÇÃO 3: SOBRE -->
+
+    <!-- SOBRE -->
     <section id="sobre" class="secao sobre">
-      <h2>Sobre nós</h2>
-      <p>A história da "Doce Encanto" começou com o amor pela confeitaria. Marlene, sua fundadora, trabalha fazendo bolos há mais de 25 anos, transformando dedicação e talento em doces momentos. Em 2018, decidiu realizar seu sonho e abriu sua própria loja, levando ainda mais sabor, carinho e encanto para cada cliente.</p>
 
-      <div class="sobre-blocos">
-        <div>
-          <h3>Horários</h3>
-          <ul>
-            <li>Segunda a Sábado: 07h às 19h</li>
-            <li>Pedidos com no mínimo 3 dias de antecedência.</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Onde estamos</h3>
-          <address>
-           Travessa fictícia das rosas, 12, Candeias (BA)<br>
-            WhatsApp: (71) 90000-0004<br>
-            Instagram: @doceencanto.cand
-          </address>
-        </div>
-        <div>
-          <h3>Pagamento</h3>
-          <p>Pix, dinheiro e cartão.</p>
-        </div>
+      <div class="titulo-secao">
+
+        <p class="subtitulo">NOSSA HISTÓRIA</p>
+
+        <h2>Sobre nós</h2>
+
       </div>
-    </section>
 
-    <!-- SEÇÃO 4: CONTATO -->
-    <section id="contato" class="secao">
-      <h2>Faça seu pedido</h2>
-      <p>Mande sua mensagem e respondemos pelo WhatsApp.
+
+      <p class="historia">
+
+        A história da Doce Encanto começou com o amor pela confeitaria.
+        Marlene, sua fundadora, trabalha fazendo bolos há mais de 25 anos,
+        transformando dedicação e talento em doces momentos.
+
+        Em 2018, decidiu realizar seu sonho e abriu sua própria loja,
+        levando ainda mais sabor, carinho e encanto para cada cliente.
+
       </p>
 
-      <form id="form-contato" class="formulario" novalidate>
-        <label for="nome">Nome</label>
-        <input type="text" id="nome" name="nome" autocomplete="name">
+
+      <div class="sobre-blocos">
+
+
+        <div class="sobre-item">
+
+          <h3>Horários</h3>
+
+          <p>Segunda a sábado: 07h às 19h.</p>
+
+          <p>
+            Pedidos com no mínimo 3 dias de antecedência.
+          </p>
+
+        </div>
+
+
+        <div class="sobre-item">
+
+          <h3>Onde estamos</h3>
+
+          <address>
+
+            Travessa fictícia das Rosas, 12, Candeias (BA)<br>
+
+            WhatsApp: (71) 90000-0004<br>
+
+            Instagram: @doceencanto.cand
+
+          </address>
+
+        </div>
+
+
+        <div class="sobre-item">
+
+          <h3>Pagamento</h3>
+
+          <p>Pix, dinheiro e cartão.</p>
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao contato">
+
+      <div class="titulo-secao">
+
+        <p class="subtitulo">FALE CONOSCO</p>
+
+        <h2>Faça seu pedido</h2>
+
+        <p>
+          Preencha os campos para registrar sua solicitação.
+        </p>
+
+      </div>
+
+
+      <form
+        id="form-contato"
+        class="formulario"
+        novalidate>
+
+
+        <label for="nome">
+          Nome
+        </label>
+
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          autocomplete="name"
+          placeholder="Digite seu nome"
+          required>
+
         <small class="erro" id="erro-nome"></small>
 
-        <label for="telefone">Telefone com DDD</label>
-        <input type="tel" id="telefone" name="telefone" autocomplete="tel" placeholder="(71) 99999-9999">
+
+        <label for="telefone">
+          Telefone com DDD
+        </label>
+
+        <input
+          type="tel"
+          id="telefone"
+          name="telefone"
+          autocomplete="tel"
+          placeholder="(71) 99999-9999"
+          required>
+
         <small class="erro" id="erro-telefone"></small>
 
-        <label for="mensagem">Pedido ou mensagem</label>
-        <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+
+        <label for="mensagem">
+          Pedido ou mensagem
+        </label>
+
+        <textarea
+          id="mensagem"
+          name="mensagem"
+          rows="4"
+          placeholder="Conte o que você deseja encomendar"
+          required></textarea>
+
         <small class="erro" id="erro-mensagem"></small>
 
-        <button type="submit" class="botao">Enviar</button>
-        <p id="confirmacao" class="confirmacao" aria-live="polite"></p>
+
+        <button type="submit" class="botao">
+          Enviar pedido
+        </button>
+
+
+        <p
+          id="confirmacao"
+          class="confirmacao"
+          aria-live="polite">
+        </p>
+
+
       </form>
+
     </section>
 
   </main>
 
+
+  <!-- RODAPÉ -->
   <footer class="rodape">
-    <p>Doce Encanto · Candeias (BA) · Site de exemplo do Projeto Integrador SENAI</p>
+
+    <p>Doce Encanto · Candeias (BA)</p>
+
+    <p>
+      Feito com carinho para adoçar seus momentos.
+    </p>
+
   </footer>
 
+
+  <!-- FILTROS DO CARDÁPIO -->
+  <script>
+
+    const botoesFiltro = document.querySelectorAll(".filtro");
+
+    const produtos = document.querySelectorAll(".card");
+
+    botoesFiltro.forEach(botao => {
+
+      botao.addEventListener("click", () => {
+
+        const categoria = botao.dataset.filtro;
+
+        // Atualiza o botão selecionado
+        botoesFiltro.forEach(item => {
+
+          item.classList.remove("ativo");
+
+          item.setAttribute("aria-pressed", "false");
+
+        });
+
+        botao.classList.add("ativo");
+
+        botao.setAttribute("aria-pressed", "true");
+
+        // Filtra os produtos
+        produtos.forEach(produto => {
+
+          const mostrarProduto =
+            categoria === "todos" ||
+            produto.dataset.categoria === categoria;
+
+          produto.hidden = !mostrarProduto;
+
+        });
+
+      });
+
+    });
+
+  </script>
+
+
+  <!-- JAVASCRIPT DO FORMULÁRIO -->
   <script src="js/script.js"></script>
+
+
 </body>
 </html>
