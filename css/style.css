@@ -1,6 +1,5 @@
-/* ===== CORES E FONTES DA MARCA (identidade visual) ===== */
 
-
+/* ===== IDENTIDADE VISUAL DOCE ENCANTO ===== */
 
 :root {
   --rosa: #F4DDE1;
@@ -10,30 +9,33 @@
   --creme: #F7F0E5;
   --texto: #3D302D;
   --branco: #FFFFFF;
+  --erro: #C62828;
+  --fonte: Arial, sans-serif;
 }
-
-
-
 
 * {
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
   font-family: var(--fonte);
   font-size: 16px;
-  line-height: 1.5;
+  line-height: 1.6;
   color: var(--texto);
   background: var(--creme);
 }
 
 img {
   max-width: 100%;
-  height: auto;
 }
 
-/* ===== CABEÇALHO E MENU ===== */
+/* ===== CABEÇALHO ===== */
+
 .cabecalho {
   position: sticky;
   top: 0;
@@ -42,247 +44,377 @@ img {
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 8px;
-  padding: 10px 16px;
-  background: var(--roxo);
+  gap: 12px;
+  padding: 12px 5%;
+  background: var(--chocolate);
 }
 
 .marca {
   display: flex;
   align-items: center;
-  gap: 8px;
-  color: #ffffff;
+  gap: 10px;
+  color: var(--branco);
   font-weight: bold;
-  font-size: 20px;
+  font-size: 21px;
   text-decoration: none;
+}
+
+.marca img {
+  display: block;
+  width: 44px !important;
+  height: 44px !important;
+  max-width: 44px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .menu {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 16px;
+  gap: 8px 20px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .menu a {
-  color: #ffffff;
-  text-decoration: none;
-  padding: 6px 0;
   display: inline-block;
+  padding: 8px 0;
+  color: var(--branco);
+  text-decoration: none;
+  font-weight: bold;
 }
 
-.menu a:hover,
-.menu a:focus {
+.menu a:hover {
   text-decoration: underline;
 }
 
-/* ===== SEÇÃO INÍCIO ===== */
+/* ===== INÍCIO ===== */
+
 .inicio {
-  padding: 48px 16px;
+  padding: 90px 20px;
   text-align: center;
-  background: var(--roxo-claro);
+  background: var(--rosa-claro);
+}
+
+.inicio-conteudo {
+  max-width: 750px;
+  margin: auto;
 }
 
 .inicio h1 {
-  margin: 0 0 12px;
-  font-size: 28px;
-  color: var(--roxo);
+  margin: 12px 0;
+  color: var(--chocolate);
+  font-size: 42px;
+  line-height: 1.2;
 }
 
-/* ===== BOTÃO (usado no Início e no formulário) ===== */
+.subtitulo {
+  color: var(--marrom);
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* ===== BOTÕES ===== */
+
 .botao {
   display: inline-block;
-  min-height: 44px;
+  min-height: 46px;
   padding: 12px 24px;
   border: none;
   border-radius: 8px;
-  background: var(--verde);
-  color: #ffffff;
+  background: var(--marrom);
+  color: var(--branco);
   font-size: 16px;
   font-weight: bold;
   text-decoration: none;
   cursor: pointer;
+  visibility: visible;
+  opacity: 1;
 }
 
 .botao:hover {
-  background: #1f5e23;
+  background: var(--chocolate);
 }
 
-/* foco visível para quem navega pelo teclado (acessibilidade) */
-a:focus-visible,
-button:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
-  outline: 3px solid #f2c94c;
-  outline-offset: 2px;
-}
+/* ===== SEÇÕES ===== */
 
-/* ===== SEÇÕES EM GERAL ===== */
 .secao {
-  padding: 40px 16px;
-  max-width: 1000px;
-  margin: 0 auto;
+  max-width: 1150px;
+  margin: auto;
+  padding: 55px 20px;
 }
 
 .secao h2 {
-  margin-top: 0;
-  font-size: 24px;
-  color: var(--roxo);
+  margin: 0;
+  color: var(--chocolate);
+  font-size: 30px;
 }
 
-/* ===== CATÁLOGO ===== */
+.titulo-secao {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* ===== FILTROS ===== */
+
 .filtros {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 20px;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 28px;
 }
 
 .filtro {
   min-height: 44px;
-  padding: 8px 16px;
-  border: 2px solid var(--roxo);
-  border-radius: 20px;
-  background: #ffffff;
-  color: var(--roxo);
+  padding: 9px 20px;
+  border: 2px solid var(--marrom);
+  border-radius: 25px;
+  background: var(--branco);
+  color: var(--chocolate);
   font-size: 15px;
+  font-weight: bold;
   cursor: pointer;
+  visibility: visible;
+  opacity: 1;
+}
+
+.filtro:hover {
+  background: var(--rosa);
 }
 
 .filtro.ativo {
-  background: var(--roxo);
-  color: #ffffff;
+  background: var(--marrom);
+  color: var(--branco);
 }
+
+/* ===== CARDS ===== */
 
 .cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
 .card {
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 12px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--branco);
+  box-shadow: 0 3px 12px rgba(74, 41, 37, 0.12);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
 }
 
 .card img {
-  border-radius: 8px;
   display: block;
   width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-conteudo {
+  padding: 14px;
 }
 
 .card h3 {
-  margin: 10px 0 4px;
-  font-size: 17px;
+  margin: 0 0 6px;
+  color: var(--chocolate);
+  font-size: 18px;
 }
 
 .card p {
-  margin: 0 0 6px;
+  margin: 0 0 8px;
   font-size: 14px;
 }
 
 .card .preco {
-  font-size: 18px;
+  margin-top: 10px;
+  color: var(--marrom);
+  font-size: 16px;
   font-weight: bold;
-  color: var(--verde);
 }
 
 /* ===== SOBRE ===== */
+
+.sobre {
+  max-width: none;
+  padding: 55px max(20px, calc((100% - 1110px) / 2));
+  background: var(--rosa-claro);
+}
+
+.historia {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
 .sobre-blocos {
   display: grid;
-  gap: 16px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-.sobre-blocos h3 {
-  margin-bottom: 4px;
-  color: var(--roxo);
+.sobre-item {
+  padding: 20px;
+  border-radius: 12px;
+  background: var(--branco);
 }
 
-.sobre-blocos ul {
-  margin: 0;
-  padding-left: 20px;
+.sobre-item h3 {
+  margin-top: 0;
+  color: var(--chocolate);
 }
 
 address {
   font-style: normal;
 }
 
-/* ===== FORMULÁRIO DE CONTATO ===== */
+/* ===== CONTATO ===== */
+
+.contato {
+  max-width: 750px;
+}
+
 .formulario {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
   max-width: 520px;
+  margin: auto;
 }
 
 .formulario label {
-  font-weight: bold;
   margin-top: 8px;
+  font-weight: bold;
 }
 
 .formulario input,
 .formulario textarea {
-  font: inherit;
-  padding: 10px;
-  border: 2px solid #8a8a8a;
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #C9B8B0;
   border-radius: 8px;
+  background: var(--branco);
+  color: var(--texto);
+  font: inherit;
 }
 
-.formulario .campo-erro {
-  border-color: var(--erro);
+.formulario input:focus,
+.formulario textarea:focus {
+  border-color: var(--marrom);
+  outline: none;
 }
 
 .erro {
+  min-height: 18px;
   color: var(--erro);
-  min-height: 1em;
-}
-
-.formulario .botao {
-  margin-top: 12px;
-  align-self: flex-start;
+  font-size: 13px;
 }
 
 .confirmacao {
-  color: var(--verde);
+  color: var(--marrom);
   font-weight: bold;
 }
 
 /* ===== RODAPÉ ===== */
+
 .rodape {
-  padding: 20px 16px;
+  padding: 22px 16px;
+  background: var(--chocolate);
+  color: var(--branco);
   text-align: center;
-  background: var(--roxo);
-  color: #ffffff;
   font-size: 14px;
 }
 
-/* ===== TELAS MAIORES (tablet e computador) ===== */
+.rodape p {
+  margin: 4px;
+}
+
+/* ===== ACESSIBILIDADE ===== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #D69B38;
+  outline-offset: 3px;
+}
+
+/* ===== TABLETS ===== */
+
 @media (min-width: 768px) {
-  .inicio {
-    padding: 80px 16px;
-  }
-
-  .inicio h1 {
-    font-size: 40px;
-  }
-
   .cards {
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
   }
 
-  .sobre-blocos {
-    grid-template-columns: repeat(3, 1fr);
+  .card img {
+    height: 220px;
+  }
+
+  .inicio {
+    padding: 110px 20px;
   }
 }
+
+/* ===== COMPUTADORES ===== */
 
 @media (min-width: 1024px) {
   .cards {
     grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ===== CELULARES ===== */
+
+@media (max-width: 600px) {
+  .cabecalho {
+    justify-content: center;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 5px 14px;
+  }
+
+  .inicio {
+    padding: 65px 18px;
+  }
+
+  .inicio h1 {
+    font-size: 30px;
+  }
+
+  .secao {
+    padding: 40px 15px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .card img {
+    height: 140px;
+  }
+
+  .sobre-blocos {
+    grid-template-columns: 1fr;
+  }
+
+  .filtro {
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .cards {
+    grid-template-columns: 1fr;
   }
 }
 
