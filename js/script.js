@@ -81,7 +81,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     if (valido) {
-      confirmacao.textContent = "Mensagem recebido, " + campoNome.value.trim() + "! Vamos responder pelo WhatsApp.";
+      confirmacao.textContent = "Mensagem recebida, " + campoNome.value.trim() + "! Vamos responder pelo WhatsApp.";
       form.reset();
     }
   });
