@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -34,7 +35,6 @@
 
   </header>
 
-
   <main>
 
     <!-- INÍCIO -->
@@ -54,7 +54,7 @@
         </p>
 
         <a href="#catalogo" class="botao">
-          Conheça nosso Cartálogo
+          Conheça nosso cardápio
         </a>
 
       </div>
@@ -135,7 +135,6 @@
       <!-- PRODUTOS -->
       <div class="cards">
 
-
         <!-- BOLO DE AIPIM -->
         <article class="card" data-categoria="bolos">
 
@@ -153,7 +152,7 @@
               e sabor irresistível.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">R$ 35,00 / kg</p>
 
           </div>
 
@@ -177,7 +176,7 @@
               melhores momentos.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">A partir de R$ 65,00 / kg</p>
 
           </div>
 
@@ -201,7 +200,7 @@
               perfeitos para qualquer comemoração.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">R$ 70,00 / kg</p>
 
           </div>
 
@@ -225,7 +224,7 @@
               gostinho especial de tradição.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">R$ 45,00 / kg</p>
 
           </div>
 
@@ -249,7 +248,7 @@
               reuniões e momentos especiais.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">R$ 50,00 / kg</p>
 
           </div>
 
@@ -273,7 +272,7 @@
               para compartilhar.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">R$ 50,00 / kg</p>
 
           </div>
 
@@ -297,7 +296,7 @@
               deixar sua comemoração completa.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">A partir de R$ 50,00 / kg</p>
 
           </div>
 
@@ -321,12 +320,11 @@
               ainda mais prática e especial.
             </p>
 
-            <p class="preco">Consulte valores</p>
+            <p class="preco">A partir de R$ 180,00 / kit</p>
 
           </div>
 
         </article>
-
 
       </div>
 
@@ -344,7 +342,6 @@
 
       </div>
 
-
       <p class="historia">
 
         A história da Doce Encanto começou com o amor pela confeitaria.
@@ -356,9 +353,7 @@
 
       </p>
 
-
       <div class="sobre-blocos">
-
 
         <div class="sobre-item">
 
@@ -372,23 +367,17 @@
 
         </div>
 
-
         <div class="sobre-item">
 
           <h3>Onde estamos</h3>
 
           <address>
-
             Travessa fictícia das Rosas, 12, Candeias (BA)<br>
-
             WhatsApp: (71) 90000-0004<br>
-
             Instagram: @doceencanto.cand
-
           </address>
 
         </div>
-
 
         <div class="sobre-item">
 
@@ -397,7 +386,6 @@
           <p>Pix, dinheiro e cartão.</p>
 
         </div>
-
 
       </div>
 
@@ -419,13 +407,12 @@
 
       </div>
 
-
       <form
         id="form-contato"
         class="formulario"
         novalidate>
 
-
+        <!-- NOME -->
         <label for="nome">
           Nome
         </label>
@@ -435,12 +422,17 @@
           id="nome"
           name="nome"
           autocomplete="name"
-          placeholder=""
+          placeholder="Digite seu nome"
           required>
 
-        <small class="erro" id="erro-nome"></small>
+        <small
+          class="erro"
+          id="erro-nome"
+          aria-live="polite">
+        </small>
 
 
+        <!-- TELEFONE -->
         <label for="telefone">
           Telefone com DDD
         </label>
@@ -451,36 +443,47 @@
           name="telefone"
           autocomplete="tel"
           placeholder="(71) 99999-9999"
+          maxlength="15"
           required>
 
-        <small class="erro" id="erro-telefone"></small>
+        <small
+          class="erro"
+          id="erro-telefone"
+          aria-live="polite">
+        </small>
 
 
-        <label for="mensagem">
-          Mensagem
+        <!-- MENSAGEM -->
+        <label for="pedido">
+          Pedido ou mensagem
         </label>
 
         <textarea
-          id="mensagem"
-          name="mensagem"
+          id="pedido"
+          name="pedido"
           rows="4"
-          placeholder= ""
+          placeholder="Ex: Gostaria de encomendar um bolo para sábado..."
           required></textarea>
 
-        <small class="erro" id="erro-mensagem"></small>
+        <small
+          class="erro"
+          id="erro-pedido"
+          aria-live="polite">
+        </small>
 
 
+        <!-- BOTÃO -->
         <button type="submit" class="botao">
           Enviar pedido
         </button>
 
 
+        <!-- CONFIRMAÇÃO -->
         <p
           id="confirmacao"
           class="confirmacao"
           aria-live="polite">
         </p>
-
 
       </form>
 
@@ -492,62 +495,16 @@
   <!-- RODAPÉ -->
   <footer class="rodape">
 
-    <p>Doce Encanto · Candeias (BA)</p>
-
     <p>
-      Feito com carinho para adoçar seus momentos.
+      &copy; 2026 Doce Encanto Confeitaria.
+      Todos os direitos reservados.
     </p>
 
   </footer>
 
 
-  <!-- FILTROS DO CATÁLOGO -->
-  <script>
-
-    const botoesFiltro = document.querySelectorAll(".filtro");
-
-    const produtos = document.querySelectorAll(".card");
-
-    botoesFiltro.forEach(botao => {
-
-      botao.addEventListener("click", () => {
-
-        const categoria = botao.dataset.filtro;
-
-        // Atualiza o botão selecionado
-        botoesFiltro.forEach(item => {
-
-          item.classList.remove("ativo");
-
-          item.setAttribute("aria-pressed", "false");
-
-        });
-
-        botao.classList.add("ativo");
-
-        botao.setAttribute("aria-pressed", "true");
-
-        // Filtra os produtos
-        produtos.forEach(produto => {
-
-          const mostrarProduto =
-            categoria === "todos" ||
-            produto.dataset.categoria === categoria;
-
-          produto.hidden = !mostrarProduto;
-
-        });
-
-      });
-
-    });
-
-  </script>
-
-
-  <!-- JAVASCRIPT DO FORMULÁRIO -->
+  <!-- JAVASCRIPT -->
   <script src="js/script.js"></script>
-
 
 </body>
 </html>
