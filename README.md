@@ -2,7 +2,7 @@
 
 A história da Doce Encanto começou com o amor pela confeitaria. Marlene, sua fundadora, trabalha fazendo bolos há mais de 25 anos, transformando dedicação e talento em doces momentos. Em 2018, decidiu realizar seu sonho e abriu sua própria loja, levando ainda mais sabor, carinho e encanto para cada cliente.
 
-Site publicado: https://silasdsilva6prog.github.io/Doceencannto-Confeitaria/
+Site publicado: https://silasdsilva6-prog.github.io/Doceencannto-Confeitaria/
 
 ## Integrantes do Squad
 
